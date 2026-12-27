@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+data/
+results/
+scorer_results/
+*.csv
+*.zip
+!backtest.csv
+!validation_predictions.csv
+!december_chart_inputs.csv
